@@ -1,8 +1,10 @@
 # Ontologi Silsilah Keluarga — Panduan Protégé (Bahasa Indonesia)
 
-README ini menjelaskan cara membuat ontologi silsilah keluarga dari nol di Protégé. Anda akan membuat kelas, properti objek dan data, individu (instance), menambahkan aturan SWRL, lalu menjalankan reasoner untuk melihat inferensi otomatis.
+Kelompok 11
 
-Catatan: Anda bebas memakai IRI dasar (base IRI) sendiri atau menggunakan yang dibuat otomatis oleh Protégé. Pada panduan ini, IRI spesifik tidak dicantumkan.
+- Reynandriel Pramas Thandya 5025231113
+- Gregorius Setiadharma 5025231268
+- Valensio Arvin Putra Setiawan 5025231273
 
 ## Membuat Kelas (Classes)
 
@@ -276,7 +278,7 @@ Buka tab SWRL di Protégé dan tambahkan aturan berikut. Anda boleh menyesuaikan
 
 Aturan (SWRL):
 
-```swrl
+```
 # (R1) hasHusband: turunan dari hasSpouse + Man
 Person(?p1) ^ Person(?p2) ^ hasSpouse(?p1, ?p2) ^ Man(?p2) -> hasHusband(?p1, ?p2)
 
